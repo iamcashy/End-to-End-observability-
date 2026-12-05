@@ -1,0 +1,21 @@
+# Terraform state, local providers, and generated plans
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Local configuration and credentials
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated Lambda packages
+*.zip
